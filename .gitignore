@@ -1,0 +1,12 @@
+# Generated dashboard (rebuild with `python build.py`)
+dashboard.html
+*.html
+!nba_dashboard/**/*.html
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
